@@ -1,0 +1,51 @@
+{
+  "name": "aircityinit",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "animate.css": "^4.1.1",
+    "ant-design-vue": "^1.7.7",
+    "axios": "^0.21.1",
+    "core-js": "^3.6.5",
+    "dayjs": "^1.10.7",
+    "echarts": "^5.2.2",
+    "echarts-gl": "^2.0.8",
+    "echarts-liquidfill": "^3.1.0",
+    "element-ui": "^2.15.3",
+    "file-saver": "^2.0.5",
+    "highcharts": "^9.3.1",
+    "js-cookie": "^3.0.0",
+    "lodash": "^4.17.0",
+    "number-flip": "^1.1.8",
+    "qs": "^6.11.0",
+    "qweather-icons": "^1.1.0",
+    "video.js": "^7.15.4",
+    "videojs-contrib-hls": "^5.15.0",
+    "vue": "^2.6.11",
+    "vue-awesome-swiper": "^4.1.1",
+    "vue-highcharts": "^0.2.0",
+    "vue-router": "^3.2.0",
+    "vue-video-player": "^5.0.2",
+    "vuex": "^3.4.0",
+    "xlsx": "^0.17.4"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~4.5.0",
+    "@vue/cli-plugin-eslint": "~4.5.0",
+    "@vue/cli-plugin-router": "~4.5.0",
+    "@vue/cli-plugin-vuex": "~4.5.0",
+    "@vue/cli-service": "~4.5.0",
+    "babel-eslint": "^10.1.0",
+    "eslint": "^6.7.2",
+    "eslint-plugin-vue": "^6.2.2",
+    "sass": "^1.26.5",
+    "sass-loader": "^8.0.2",
+    "swiper": "^7.2.0",
+    "vue-template-compiler": "^2.6.11"
+  }
+}

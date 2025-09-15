@@ -1,0 +1,72 @@
+
+正在处理算法 1/5…
+正在启动 相交 算法…
+输入参数：
+{'INPUT': 'F_LD_441521_XZJX_2021_1c7fb4f4_208c_439a_a299_504b2da7c9e6',
+'INPUT_FIELDS': [],
+'OUTPUT': <QgsProcessingOutputLayerDefinition {'sink':C:\Users\fangs\Desktop\12\F_LD_441521_XZJX_2021_1c7fb4f4_208c_439a_a299_504b2da7c9e6, 'createOptions': {}}>,
+'OVERLAY': 'region_568733c4_7abc_4772_948e_2616f00128e7',
+'OVERLAY_FIELDS': [],
+'OVERLAY_FIELDS_PREFIX': ''}
+
+“F_LD_441521_XZJX_2021”中的要素(1252) 具有无效的几何图形并跳过，请修复几何图形或将进程设置更改为“忽略无效输入要素”选项。
+“F_LD_441521_XZJX_2021”中的要素(4052) 具有无效的几何图形并跳过，请修复几何图形或将进程设置更改为“忽略无效输入要素”选项。
+算法相交已正确的执行...
+Execution completed in 237.43 seconds
+结果：
+{'OUTPUT': 'C:\\Users\\fangs\\Desktop\\12\\F_LD_441521_XZJX_2021_1c7fb4f4_208c_439a_a299_504b2da7c9e6.gpkg'}
+
+载入结果图层
+
+正在处理算法 2/5…
+正在启动 相交 算法…
+输入参数：
+{'INPUT': 'gt_tdlyxza_fc3ddb84_0fd6_4748_9013_bc7962d224d1',
+'INPUT_FIELDS': [],
+'OUTPUT': <QgsProcessingOutputLayerDefinition {'sink':C:\Users\fangs\Desktop\12\gt_tdlyxza_fc3ddb84_0fd6_4748_9013_bc7962d224d1, 'createOptions': {}}>,
+'OVERLAY': 'region_568733c4_7abc_4772_948e_2616f00128e7',
+'OVERLAY_FIELDS': [],
+'OVERLAY_FIELDS_PREFIX': ''}
+
+算法相交已正确的执行...
+Execution completed in 572.51 seconds
+结果：
+{'OUTPUT': 'C:\\Users\\fangs\\Desktop\\12\\gt_tdlyxza_fc3ddb84_0fd6_4748_9013_bc7962d224d1.gpkg'}
+
+载入结果图层
+
+正在处理算法 3/5…
+正在启动 相交 算法…
+输入参数：
+{'INPUT': 'iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3',
+'INPUT_FIELDS': [],
+'OUTPUT': <QgsProcessingOutputLayerDefinition {'sink':C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3, 'createOptions': {}}>,
+'OVERLAY': 'region_568733c4_7abc_4772_948e_2616f00128e7',
+'OVERLAY_FIELDS': [],
+'OVERLAY_FIELDS_PREFIX': ''}
+
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：sqlite3_exec(CREATE TABLE "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "fid" INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, "geom" MULTIPOLYGON, "id" MEDIUMINT, "refname" TEXT(254), "shape_area" REAL, "镇区" TEXT(10), "描述" TEXT(50), "纸质面积" REAL, "移交日期" REAL, "bsm" INTEGER, "ysdm" TEXT(10), "bhpkbh" TEXT(16), "bhpkmj" REAL, "jbntmj" REAL, "gdmj" REAL, "szfw" TEXT(200), "zldjdm" TEXT(2), "bhkssj" DATE, "bhjssj" DATE, "bz" TEXT(50), "SHAPE_AREA" REAL, "name" TEXT(60), "admin" TEXT(12), "symbol" TEXT(12), "area" REAL, "len" REAL, "唯一标识码" TEXT(50), "更新人" TEXT(50), "shape_leng" REAL, "fme_featur" TEXT(50), "fid_" INTEGER, "entity" TEXT, "layer" TEXT, "color" INTEGER, "linetype" TEXT, "elevation" REAL, "linewt" INTEGER, "refname_2" TEXT)) failed: duplicate column name: SHAPE_AREA）
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+“iubztudi”中的要素(19) 具有无效的几何图形并跳过，请修复几何图形或将进程设置更改为“忽略无效输入要素”选项。
+“iubztudi”中的要素(21) 具有无效的几何图形并跳过，请修复几何图形或将进程设置更改为“忽略无效输入要素”选项。
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+“iubztudi”中的要素(34) 具有无效的几何图形并跳过，请修复几何图形或将进程设置更改为“忽略无效输入要素”选项。
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+“iubztudi”中的要素(40) 具有无效的几何图形并跳过，请修复几何图形或将进程设置更改为“忽略无效输入要素”选项。
+“iubztudi”中的要素(41) 具有无效的几何图形并跳过，请修复几何图形或将进程设置更改为“忽略无效输入要素”选项。
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+无法将要素写入C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg: 要素创建失败（OGR错误：failed to prepare SQL: INSERT INTO "iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3" ( "geom", "id", "refname", "shape_area", "镇区", "描述", "纸质面积", "移交日期", "bsm", "ysdm", "bhpkbh", "bhpkmj", "jbntmj", "gdmj", "szfw", "zldjdm", "bhkssj", "bhjssj", "bz", "SHAPE_AREA", "name", "admin", "symbol", "area", "len", "唯一标识码", "更新人", "shape_leng", "fme_featur", "fid_", "entity", "layer", "color", "linetype", "elevation", "linewt", "refname_2") VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)）
+算法相交已正确的执行...
+Execution completed in 4.96 seconds
+结果：
+{'OUTPUT': 'C:\\Users\\fangs\\Desktop\\12\\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg'}
+
+载入结果图层
+下面的图层没有正确地生成。
+• C:\Users\fangs\Desktop\12\iubztudi_214cda83_cc29_46d8_8b9e_a008f12039a3.gpkg
+您可以在QGIS主窗口中查看'日志消息面板'，以便找到关于该算法执行的更多信息。

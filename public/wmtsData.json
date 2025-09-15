@@ -1,0 +1,59 @@
+[{
+        "name": "现状道路图",
+        "layer_chinese_name": "现状道路图",
+        "id": 1,
+        "type": "现状",
+        "wmtsSettings": [
+            "现状道路图",
+            "http://19.103.11.92:6080/geoscene/rest/services/Hosted/%E7%8E%B0%E7%8A%B6%E9%81%93%E8%B7%AF4526wmts/MapServer"
+        ],
+        "wmsSettings": {
+            "layerName": ""
+        },
+        "show": false
+    },
+    {
+        "name": "地图注记",
+        "layer_chinese_name": "地图注记",
+        "id": 2,
+        "type": "现状",
+        "wmtsSettings": [
+            "地图注记",
+            "http://19.103.11.92:6080/geoscene/rest/services/Hosted/%E5%9C%B0%E5%9B%BE%E6%B3%A8%E8%AE%B0wmts/MapServer"
+        ],
+        "wmsSettings": {
+            "layerName": ""
+        },
+        "show": false
+    },
+    {
+        "name": "规划道路图",
+        "layer_chinese_name": "规划道路图",
+        "id": 3,
+        "type": "规划",
+        "wmtsSettings": [
+            "规划道路图",
+            "http://19.103.11.92:6080/geoscene/rest/services/Hosted/%E8%A7%84%E5%88%92%E9%81%93%E8%B7%AFwmts/MapServer"
+        ],
+        "wmsSettings": {
+            "layerName": "ghdl_4526feature",
+            "layerType": "esriGeometryPolyline"
+        },
+        "show": false
+    },
+    {
+        "name": "城市总体规划图",
+        "layer_chinese_name": "城市总体规划图",
+        "id": 4,
+        "type": "规划",
+        "wmtsSettings": [
+            "城市总体规划图",
+            "http://19.103.11.92:6080/geoscene/rest/services/Hosted/2020%E5%9F%8E%E5%B8%82%E6%80%BB%E8%A7%84WMST/MapServer"
+        ],
+        "wmsSettings": {
+            "layerName": "cszg2020_4526",
+            "layerType": "esriGeometryPolygon"
+        },
+        "show": false
+    }
+]

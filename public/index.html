@@ -1,0 +1,46 @@
+<!--
+ * @Author: your name
+ * @Date: 2021-08-02 00:14:12
+ * @LastEditTime: 2022-11-01 15:56:18
+ * @LastEditors: huangyongcong
+ * @Description: In User Settings Edit
+ * @FilePath: \aircityinit\public\index.html
+-->
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <link rel="icon" href="<%= BASE_URL %>logo.ico" />
+    <title>
+        <%= htmlWebpackPlugin.options.title %>
+    </title>
+    <!-- aircity -->
+    <script src="./aircity/userinfo.js"></script>
+    <!-- <script src="./aircity/ac.min.js"></script>
+    <script src="./aircity/ac_conf.js"></script> -->
+    <script src="./airCity/SDK/ac.min.js"></script>
+    <script src="./airCity/SDK/ac_conf.js"></script>
+
+    <script src="//at.alicdn.com/t/font_3386523_79g7rslys1h.js"></script>
+    <!-- 全景图 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/photo-sphere-viewer@4/dist/photo-sphere-viewer.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/three/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/uevent@2/browser.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/photo-sphere-viewer@4/dist/photo-sphere-viewer.min.js"></script>
+
+</head>
+
+<body>
+    <noscript>
+    <strong>We're sorry but <%= htmlWebpackPlugin.options.title %> doesn't work
+        properly without JavaScript enabled. Please enable it to
+        continue.</strong>
+  </noscript>
+    <div id="app"></div>
+    <!-- built files will be auto injected -->
+</body>
+
+</html>

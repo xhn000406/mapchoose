@@ -1,0 +1,299 @@
+[
+  {
+    "id": 11,
+    "first_class": "三区三线",
+    "layer_english_name": "yongJiuJBNT",
+    "layer_chinese_name": "永久基本农田",
+    "layer_class_field": "0",
+    "crs": 4526,
+    "type": "polygon",
+    "note": "",
+    "hex": "#EFECA5"
+  },
+  {
+    "id": 12,
+    "first_class": "三区三线",
+    "layer_english_name": "luYuShengTBHHX",
+    "layer_chinese_name": "陆域生态保护红线",
+    "layer_class_field": "0",
+    "crs": 4490,
+    "type": "polygon",
+    "note": "",
+    "hex": "#29A078"
+  },
+  {
+    "id": 13,
+    "first_class": "三区三线",
+    "layer_english_name": "haiYangSTBHHX",
+    "layer_chinese_name": "海洋生态保护红线",
+    "layer_class_field": "0",
+    "crs": 4490,
+    "type": "polygon",
+    "note": "",
+    "hex": "#65BFD7"
+  },
+  {
+    "id": 14,
+    "first_class": "三区三线",
+    "layer_english_name": "chengZhenKFBJ",
+    "layer_chinese_name": "城镇开发边界",
+    "layer_class_field": "0",
+    "crs": 4526,
+    "type": "polygon",
+    "note": "",
+    "hex": "#FAD8BC"
+  },
+  {
+    "id": 15,
+    "first_class": "土地利用总体规划",
+    "layer_chinese_name": "建设用地管制分区",
+    "layer_english_name": "JSYDGZQ2000",
+    "layer_class_field": "gzfqmc",
+    "crs": 4526,
+    "type": "polygon",
+    "note": "基于gzfqmc进行动态附色，配色方案单独提供",
+    "hex": [
+      {
+        "layer_class_field": "gzfqmc",
+        "field_value": "default",
+        "type": "其他",
+        "hex": "#808080"
+      },
+      {
+        "layer_class_field": "gzfqmc",
+        "field_value": "允许建设区",
+        "type": "允许建设区",
+        "hex": "#DC6478"
+      },
+      {
+        "layer_class_field": "gzfqmc",
+        "field_value": "有条件建设区",
+        "type": "有条件建设区",
+        "hex": "#FFD27D"
+      },
+      {
+        "layer_class_field": "gzfqmc",
+        "field_value": "限制建设区",
+        "type": "限制建设区",
+        "hex": "#A5FF73"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "first_class": "土地利用总体规划",
+    "layer_chinese_name": "期末地类图斑",
+    "layer_english_name": "QMDLTB2000",
+    "layer_class_field": "QMGHFLBM字段与表fl_tudiliyszstigvhw组合分类",
+    "crs": 4526,
+    "type": "polygon",
+    "note": "基于QMGHFLBM字段进行动态附色，配色方案单独提供",
+    "hex": [
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": "default",
+        "type": "其他",
+        "hex": "#808080"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1110,
+        "type": "耕地",
+        "hex": "#FFFFBE"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1130,
+        "type": "耕地",
+        "hex": "#FFFFBE"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1200,
+        "type": "园地",
+        "hex": "#AFFF96"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1201,
+        "type": "园地",
+        "hex": "#AFFF96"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1210,
+        "type": "园地",
+        "hex": "#AFFF96"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1310,
+        "type": "有林地",
+        "hex": "#78DC78"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1311,
+        "type": "林地",
+        "hex": "#78DC78"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1320,
+        "type": "灌木林地",
+        "hex": "#78DC78"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1330,
+        "type": "其他林地",
+        "hex": "#78DC78"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1331,
+        "type": "林地",
+        "hex": "#78DC78"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1510,
+        "type": "设施农用地",
+        "hex": "#41E1D2"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1520,
+        "type": "农村道路",
+        "hex": "#A83800"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1530,
+        "type": "坑塘水面",
+        "hex": "#73E1FF"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1531,
+        "type": "坑塘水面",
+        "hex": "#73E1FF"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1540,
+        "type": "农田水利用地",
+        "hex": "#4682B4"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2110,
+        "type": "城镇用地",
+        "hex": "#DC6478"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2120,
+        "type": "农村居民点用地",
+        "hex": "#F58C8C"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2130,
+        "type": "采矿用地",
+        "hex": "#D2A078"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2140,
+        "type": "其他独立建设用地",
+        "hex": "#A87000"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2210,
+        "type": "铁路用地",
+        "hex": "#FA9B32"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2220,
+        "type": "公路用地",
+        "hex": "#FF854D"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2240,
+        "type": "港口码头用地",
+        "hex": "#FFB500"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2260,
+        "type": "水域",
+        "hex": "#73E1FF"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2270,
+        "type": "水工建筑用地",
+        "hex": "#E173FF"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2310,
+        "type": "风景名胜设施用地",
+        "hex": "#FFBEE8"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2320,
+        "type": "特殊用地",
+        "hex": "#FF00C5"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 3110,
+        "type": "水域",
+        "hex": "#73E1FF"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 3130,
+        "type": "水域",
+        "hex": "#73E1FF"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 3200,
+        "type": "自然保留地",
+        "hex": "#B2B2B2"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1110,
+        "type": "水田",
+        "hex": "#E7F70C"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 3110,
+        "type": "河流水面",
+        "hex": "#8AE6E7"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 1130,
+        "type": "旱地",
+        "hex": "#D0E555"
+      },
+      {
+        "layer_class_field": "QMGHFLBM",
+        "field_value": 2260,
+        "type": "水库水面",
+        "hex": "#03E0FB"
+      }
+    ],
+    "wmts": "http://192.168.21.119:8080/geoserver/gwc/service/wmts?layer=oneMap%3AQMDLTB20004547&style=&tilematrixset=EPSG%3A4547&Service=WMTS&Request=GetTile&Version=1.0.0&Format=image%2Fpng&TileMatrix=EPSG%3A4547%3A{z}&TileCol={x}&TileRow={y}"
+  }
+]

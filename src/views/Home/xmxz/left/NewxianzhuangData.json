@@ -1,0 +1,13 @@
+[
+    {
+        "id": 1,
+        "first_class": "现状道路图",
+        "layer_chinese_name": "现状道路图1",
+        "layer_english_name": "gt_sqsx_yjjbnta",
+        "layer_class_field": "0",
+        "crs": 4526,
+        "type": "polygon",
+        "note": "",
+        "hex": "#FAFF32"
+    }
+]

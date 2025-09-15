@@ -1,0 +1,45 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  /* overflow: hidden; */
+}
+#app {
+  font-family: OPPOSans !important;
+  user-select: none;
+  color: #fff;
+}
+@font-face {
+  font-family: TencentSansW7;
+  src: url("../font/TencentSans-W7.otf");
+}
+
+@font-face {
+  font-family: OPPOSans;
+  src: url("../font/OPPO\ Sans-Regular.ttf");
+}
+@font-face {
+  font-family: HuXiaoBo-NanShen;
+  src: url("../font/nanshen.otf");
+}
+.icon {
+  width: 1em; height: 1em;
+  vertical-align: -0.15em;
+  fill: currentColor;
+  overflow: hidden;
+}
+// 不可商用
+// @font-face {
+//   font-family: Ding;
+//   src: url('../font/DS-DIGI.TTF');
+// }
+::-webkit-scrollbar {
+  width: 2px;
+  height: 2px;
+}
+
+/* 滚动条的滑块 */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #ffffff 0%, #5dcff1 100%);
+  border-radius: 3px;
+}

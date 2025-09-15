@@ -1,0 +1,267 @@
+[
+    {
+        "id": 1,
+        "first_class": "永久基本农田",
+        "layer_chinese_name": "永久基本农田",
+        "layer_english_name": "gt_sqsx_yjjbnta",
+        "layer_class_field": "0",
+        "crs": 4526,
+        "type": "polygon",
+        "note": "",
+        "hex": "#FAFF32"
+    },
+    {
+        "id": 2,
+        "first_class": "稳定利用耕地",
+        "layer_chinese_name": "稳定利用耕地",
+        "layer_english_name": "wfdyliysggdi",
+        "layer_class_field": "0",
+        "crs": 4526,
+        "type": "polygon",
+        "note": "",
+        "hex": "#F5FF7D"
+    },
+    {
+        "id": 3,
+        "first_class": "一级水源保护区",
+        "layer_chinese_name": "一级水源保护区",
+        "layer_english_name": "st_wqi_dwbhq",
+        "layer_class_field": "0",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "之前的是线，转换成了面",
+        "hex": "#73E1FF"
+    },
+    {
+        "id": 4,
+        "first_class": "土地利用变更调查（2018）",
+        "layer_chinese_name": "土地利用变更调查（2018）",
+        "layer_english_name": "gt_tdlyxza",
+        "layer_class_field": "dlmc",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "基于dlmc字段与tudiliysfflz表组合分类，配色方案单独提供",
+        "hex": [
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "default",
+                "type": "其他",
+                "hex": "#808080"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "水田",
+                "type": "耕地",
+                "hex": "#FFFFBE"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "水浇地",
+                "type": "耕地",
+                "hex": "#FFFFBE"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "旱地",
+                "type": "耕地",
+                "hex": "#FFFFBE"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "果园",
+                "type": "园地",
+                "hex": "#AFFF96"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "其他园地",
+                "type": "园地",
+                "hex": "#AFFF96"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "茶园",
+                "type": "园地",
+                "hex": "#AFFF96"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "园地",
+                "type": "园地",
+                "hex": "#AFFF96"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "有林地",
+                "type": "林地",
+                "hex": "#78DC78"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "灌木林地",
+                "type": "林地",
+                "hex": "#78DC78"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "其他林地",
+                "type": "林地",
+                "hex": "#78DC78"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "天然牧草地",
+                "type": "林地",
+                "hex": "#78DC78"
+            },
+            {
+                "layer_class_field": "dlmc",
+                "field_value": "人工牧草地",
+                "type": "林地",
+                "hex": "#78DC78"
+            }
+        ]
+    },
+    {
+        "id": 21,
+        "first_class": "合作区已供应数据20220117",
+        "layer_chinese_name": "合作区已供应数据20220117",
+        "layer_english_name": "hzq_ygysj",
+        "layer_class_field": "0",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "之前的是线，转换成了面",
+        "hex": "#73E1FF"
+    },
+    {
+        "id": 22,
+        "first_class": "鹅埠镇控规未出让空地20220221",
+        "layer_chinese_name": "鹅埠镇控规未出让空地20220221",
+        "layer_english_name": "efz_kg_wcr_kd",
+        "layer_class_field": "0",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "之前的是线，转换成了面",
+        "hex": "#73E1FF"
+    },
+
+    {
+        "id": 5,
+        "first_class": "林地",
+        "layer_chinese_name": "林地",
+        "layer_english_name": "F_LD_441521_XZJX_2021",
+        "layer_class_field": "SEN_LIN_LB字段与fl_lndi表组合分类，配色方案单独提供",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "基于SEN_LIN_LB字段进行配色，配色方案单独提供",
+        "hex": [
+            {
+                "layer_class_field": "SEN_LIN_LB",
+                "field_value": "default",
+                "type": "其他",
+                "hex": "#808080"
+            },
+            {
+                "layer_class_field": "SEN_LIN_LB",
+                "field_value": 22,
+                "type": "一般商品林",
+                "hex": "#78DC78"
+            },
+            {
+                "layer_class_field": "SEN_LIN_LB",
+                "field_value": 21,
+                "type": "重点商品林",
+                "hex": "#09A106"
+            },
+            {
+                "layer_class_field": "SEN_LIN_LB",
+                "field_value": 11,
+                "type": "重点公益林",
+                "hex": "#0E570C"
+            },
+            {
+                "layer_class_field": "SEN_LIN_LB",
+                "field_value": 12,
+                "type": "一般公益林",
+                "hex": "#819980"
+            }
+        ]
+    },
+    {
+        "id": 61,
+        "first_class": "河道三期勘界",
+        "layer_chinese_name": "河岸线",
+        "layer_english_name": "zj_hdfwl",
+        "layer_class_field": "mc",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "",
+        "hex": "#73E1FF"
+    },
+    {
+        "id": 62,
+        "first_class": "河道三期勘界",
+        "layer_chinese_name": "河道管理范围",
+        "layer_english_name": "zj_hdglfwl",
+        "layer_class_field": "mc",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "",
+        "hex": "#4682B4"
+    },
+    {
+        "id": 7,
+        "first_class": "土地收储情况",
+        "layer_chinese_name": "储备土地",
+        "layer_english_name": "iubztudi",
+        "layer_class_field": "0",
+        "crs": 4526,
+        "type": "polygon",
+        "note": "",
+        "hex": "#FAD8BC"
+    },
+    {
+        "id": 7,
+        "first_class": "土地收储情况",
+        "layer_chinese_name": "已签协议范围",
+        "layer_english_name": "yiqmxxyi",
+        "layer_class_field": "0",
+        "crs": 4526,
+        "type": "polygon",
+        "note": "",
+        "hex": "#EE8F40"
+    },
+    {
+        "id": 8,
+        "first_class": "土地出让情况",
+        "layer_chinese_name": "截至2021年10月15日土地供应数据",
+        "layer_english_name": "tudigsyy20211015",
+        "layer_class_field": "0",
+        "crs": 4526,
+        "type": "polygon",
+        "note": "",
+        "hex": "#FAD8BC"
+    },
+    {
+        "id": 9,
+        "first_class": "建筑物调查成果",
+        "layer_chinese_name": "2019建筑物普查",
+        "layer_english_name": "jc_jzwa",
+        "layer_class_field": "id_0，bldg_heigh as \"建筑高度\",bldg_ld_ar as \"建筑占地面积\" ,floor_area as \"总建筑面积\"",
+        "crs": 4490,
+        "type": "polygon",
+        "note": "",
+        "hex": "#FAD8BC"
+    },
+    {
+        "id": 10,
+        "first_class": "村落",
+        "layer_chinese_name": "选址涉及村落一栏表",
+        "layer_english_name": "joinedtable_zrc",
+        "layer_class_field": "0",
+        "crs": 4490,
+        "type": "point",
+        "note": "有些自然村无户数",
+        "hex": "#E68C49"
+    }
+]

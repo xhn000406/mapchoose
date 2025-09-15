@@ -1,0 +1,78 @@
+{
+  "TreeInfo": [
+    {
+      "name": "行政区划",
+      "show": true,
+      "key": 1
+    },
+    {
+      "name": "水务资源",
+      "key": 2,
+
+      "children": [
+        {
+          "name": "水库",
+          "show": false
+        },
+        {
+          "name": "河道",
+          "show": false
+        },
+        {
+          "name": "内涝",
+          "show": false
+        },
+        {
+          "name": "山洪",
+          "show": false
+        },
+        {
+          "name": "大坝",
+          "show": false
+        },
+        {
+          "name": "潮位",
+          "show": false
+        }
+      ]
+    },
+    {
+      "key": 3,
+
+      "name": "水域划线",
+      "children": [
+        {
+          "name": "水库保护范围线",
+          "show": false
+        },
+        {
+          "name": "水库管理范围线",
+          "show": false
+        },
+        {
+          "name": "河道管理范围线",
+          "show": false
+        },
+        {
+          "name": "河道蓝线",
+          "show": false
+        }
+      ]
+    },
+    {
+      "key": 4,
+
+      "name": "水库规模",
+      "children": [
+        {
+          "name": "小一类",
+          "show": false
+        },
+        {
+          "name": "小二类",
+          "show": false
+        }
+      ]
+    }
+  ]
+}
