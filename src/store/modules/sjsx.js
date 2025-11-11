@@ -159,7 +159,9 @@ const Sjsx = {
     setIsShowXmxz(state, val) {
       state.IsShowXmxz = !state.IsShowXmxz
     },
-
+    setIsShowXmxzVal(state, val) {
+      state.IsShowXmxz = val
+    },
     setAreaData_mut(state, val) {
       state.AreaData = val;
     },

@@ -8,8 +8,14 @@ var HostConfig = {
   "Manager":"ythpt.nr.gdgov.cn/gtkjgh/txsw8088",
 //   "Player": "172.16.8.204:8088",
 // "Manager":"172.16.8.204:8088",
+//   "Player": "172.16.8.204:8088",
+// "Manager":"172.16.8.204:8088"
+  // "Player": "192.168.1.74:60001",
+  // "Manager": "192.168.1.74:60001",
   "Path": "D:/FD/cloud6.1/SDK",
   "UseHttps": false,
   "NeedLogin": false,
 }
 
+
+var webglUrl = 'https://xtbgsafe.gdzwfw.gov.cn/rz_gtkjgh/txswpt9002'

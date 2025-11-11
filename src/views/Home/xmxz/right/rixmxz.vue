@@ -18,7 +18,7 @@
       <el-radio v-model="radio" label="1">分析统计</el-radio>
     <el-radio v-model="radio" label="2">详情表</el-radio>
     </div>
-    <div class="dataFrom">以下数据最新更新日期为：2021年10月</div>
+    <!-- <div class="dataFrom">以下数据最新更新日期为：2021年10月</div> -->
     <div class="labelOne" v-show="radio == '1'">
       <analysis v-if="AreaData"></analysis>
 

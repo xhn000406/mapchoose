@@ -290,8 +290,8 @@ export default {
     },
     beforeunloadHandler() {
       // 退出全景图
-      __g.panorama.exit();
-      console.log("页面刷新前");
+      // __g.panorama.exit();
+      // console.log("页面刷新前");
       window.__g.reset();
     },
   },

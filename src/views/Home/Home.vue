@@ -53,6 +53,7 @@ import RightWindowPop from "@/components/rightWindowPop/index"; //右键工具�
 import UploadPromptBox from "@/components/windowPop/uploadPromptBox"; //上传提示框
 import PanoramaPop from "@/components/windowPop/panoramaPop"; //全景弹窗
 import { mapState } from "vuex";
+import { twoDimensionalLinkage } from '@/utils/splitManager'
 
 export default {
   name: "Home",
@@ -90,7 +91,17 @@ export default {
       // console.log(result);
     },
   },
-  created() {},
+  created() {
+    twoDimensionalLinkage();
+parent.postMessage(
+  {
+    type: "getUserId",
+    param: null,
+    callback: null,
+  },
+  "*"
+);
+  },
   mounted() {
     this.get();
   },

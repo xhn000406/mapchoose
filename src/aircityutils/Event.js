@@ -15,6 +15,49 @@ import {
 import {
     getASinglePanoramaData
 } from "@/utils/panorama/AirCityPanorama";
+
+// 防抖函数
+const debounce = (func, wait) => {
+    let timeout;
+    return function executedFunction(...args) {
+        const later = () => {
+            clearTimeout(timeout);
+            func(...args);
+        };
+        clearTimeout(timeout);
+        timeout = setTimeout(later, wait);
+    };
+};
+
+// 防抖处理CameraMoving事件的主要逻辑
+const handleCameraMoving = debounce(async (event) => {
+    // 只有当LinkAgeStore的isSetTwo为false时才执行CameraMoving的逻辑
+    if (!store.state.LinkAgeStore.isSetTwo) {
+        // console.log(event, 'event');
+        console.log('逻辑CameraMoving')
+        if (event.Position[2] <= 2000) {
+            __g.infoTree.hideByGroupId('line1');
+            __g.infoTree.hideByGroupId('line3');
+        } else {
+            __g.infoTree.showByGroupId('line1');
+            __g.infoTree.showByGroupId('line3');
+        }
+        
+        console.log(event.Position, '三维坐标三维坐标三维坐标三维坐标三维坐标三维坐标');
+        const praseCrood = await __g.coord.pcs2gcs([event.Position[0], event.Position[1]]);
+        console.log(praseCrood, '经纬度坐标经纬度坐标经纬度坐标经纬度坐标经纬度坐标');
+        const pObj = {
+          type: 'posite',
+          param: [praseCrood.coordinates[0][0], praseCrood.coordinates[0][1], Number((event.Position[2] * 7.08).toFixed(2))],
+          callback: null
+        }
+        console.log(pObj, 'pObjpObjpObjpObj');
+        setTimeout(() => {
+          parent.postMessage(pObj, "*");
+        }, 10)
+    }
+}, 100); // 100毫秒的防抖延迟
+
 let polygonTypesData = []
 const OnEvent = async(e) => {
     console.log(e, 'eeeeeeeeeeeee');
@@ -164,17 +207,20 @@ const OnEvent = async(e) => {
         }
 
     }
+
+
     if (e.eventtype === "CameraMoving") {
-        // console.log(e, 'e');
-        console.log('逻辑CameraMoving')
-        if (e.Position[2] <= 2000) {
-            __g.infoTree.hideByGroupId('line1');
-            __g.infoTree.hideByGroupId('line3');
-        } else {
-            __g.infoTree.showByGroupId('line1');
-            __g.infoTree.showByGroupId('line3');
-        }
+        // 调用防抖处理函数
+        handleCameraMoving(e);
+
+        // 相机移动完成后重置isSetTwo为false
+        setTimeout(() => {
+            store.commit('LinkAgeStore/SetIsSetTwo', false);
+        }, 200); // 稍微延长重置时间以确保防抖逻辑执行完毕
+
     }
+//   LinkAgeStore.SetIsSetTwo(false)
+   
     if (e.eventtype === "CameraTourFinished") {
         console.log("导览播放结束");
     }

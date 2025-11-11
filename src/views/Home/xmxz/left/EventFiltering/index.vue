@@ -62,12 +62,12 @@
              
             </el-radio>-->
           </div>
-          <div class="import_area">
-            <div
+          <!-- <div class="import_area"> -->
+            <!-- <div
               class="status"
               @click="ChangStatus(2)"
               :style="{ background: radioChoise === 2 ? '#409EFF' : '#fff' }"
-            ></div>
+            ></div> -->
             <!-- <el-radio v-model="radioChoise" label="2" @click="radioClick('2')"> -->
             <!-- <a-upload
               action="http://19.103.11.93:8091/overlay/analysis/upload/shp"
@@ -75,7 +75,7 @@
               :file-list="fileList"
               @change="handleChange"
             > -->
-            <a-upload
+            <!-- <a-upload
               action="http://172.16.8.204:8090/overlay/analysis/upload/shp"
               :multiple="true"
               :file-list="fileList"
@@ -89,9 +89,9 @@
                 />
                 导入
               </a-button>
-            </a-upload>
+            </a-upload> -->
             <!-- </el-radio> -->
-          </div>
+          <!-- </div> -->
         </div>
       </div>
       <div :style="{ marginTop: '60px', marginBottom: '35px' }" class="Filter">
@@ -1105,7 +1105,7 @@ export default {
 .EventFiltering {
   //   top: 0;
   //   position: absolute;
-  width: 92%;
+  width: 70%;
   padding: 10px 20px;
   box-sizing: border-box;
   margin-top: 2px;

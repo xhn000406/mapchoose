@@ -45,18 +45,18 @@
             {{ areaChangeData.name3 }}
           </span>
         </div>
-        <div class="tuceng">
-          <el-card>
+        <!-- <div class="tuceng"> -->
+          <!-- <el-card> -->
             <!-- 标题区域 -->
-            <el-row>
-              <el-col>
+            <!-- <el-row> -->
+              <!-- <el-col> -->
                 <!-- <img src="../../assets/img/treetitle.png" alt="" @click="sxym" /> -->
                 <!-- <span>{{ titleName }}</span> -->
                 <!-- <i class="el-icon-download" v-if="!openCloseTreeType" @click="openTree"></i>
           <i class="el-icon-upload2" v-else @click="closeTree"></i> -->
-              </el-col>
-            </el-row>
-            <div
+              <!-- </el-col> -->
+            <!-- </el-row> -->
+            <!-- <div -->
               class="content tree-container"
               v-show="areaChangeType == '基础数据'"
             >
@@ -75,9 +75,9 @@
                 :default-expand-all="true"
               >
               </el-tree>
-            </div>
+            <!-- </div> -->
 
-            <div
+            <!-- <div -->
               class="content tree-container"
               v-show="areaChangeType == '现状'"
             >
@@ -95,9 +95,9 @@
                 :default-expand-all="true"
               >
               </el-tree>
-            </div>
+            <!-- </div> -->
 
-            <div
+            <!-- <div -->
               class="content tree-container"
               v-show="areaChangeType == '规划'"
             >
@@ -116,52 +116,18 @@
                 :default-expand-all="true"
               >
               </el-tree>
-            </div>
+            <!-- </div> -->
 
-            <div
-              class="content tree-container"
-              v-show="areaChangeType == 'geoscene'"
-            >
-              <vGeoscene v-show="areaChangeType == 'geoscene'"></vGeoscene>
-            </div>
-          </el-card>
-        </div>
+            <!-- <div -->
+              <!-- class="content tree-container" -->
+              <!-- v-show="areaChangeType == 'geoscene'" -->
+            <!-- > -->
+              <!-- <vGeoscene v-show="areaChangeType == 'geoscene'"></vGeoscene> -->
+            <!-- </div> -->
+          <!-- </el-card> -->
+        <!-- </div> -->
       </div>
 
-      <div class="fghrgt" :style="{ left: living ? '92%' : '0px' }">
-        <!-- <transition
-          name="custom-classes-transition"
-          enter-active-class="animated fadeInLeft"
-        > -->
-        <div
-          class="left-shouqi"
-          :style="{ left: living ? '85%' : '0px' }"
-          v-show="living"
-          @click="leftaway()"
-        >
-          <!-- <img src="../../../../../src/assets/images/home/路径.png" alt="" />
-            <img
-              src="../../../../../src/assets/images/home/路径-1.png"
-              alt=""
-            /> -->
-          收起
-        </div>
-        <!-- </transition> -->
-
-        <!-- <transition
-          name="custom-classes-transition"
-          enter-active-class="animated fadeInRight"
-        > -->
-        <div
-          class="left-zhankai"
-          :style="{ left: living ? '0px' : '85%' }"
-          v-show="!living"
-          @click="leftaway()"
-        >
-          展开
-        </div>
-        <!-- </transition> -->
-      </div>
     </div>
     <!-- <EventFiltering @setXzCheckedArr="test" /> -->
     <EventFiltering />
@@ -448,17 +414,21 @@ export default {
 
 <style lang="scss" scoped>
 .left {
-  width: 432px;
   height: calc(100% - 120px);
   position: absolute;
   left: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   //   border: 1px solid red;
   // top: 95px;
-  bottom: -20px;
-
+  bottom: 20px;
+ @media screen and (min-width: 1200px) {
+    left: 3%;
+  }
   .top {
     width: 430px;
-    height: 405px;
+    // height: 405px;
     //   height: calc(100% - 95px);
     //   position: absolute;
     //   left: 20px;

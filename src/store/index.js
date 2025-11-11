@@ -10,9 +10,7 @@ import Vue from "vue";
 import Vuex from "vuex";
 
 // 导入模块
-import {
-    AirCity
-} from "./modules/AirCity"
+import { AirCity } from "./modules/AirCity"
 import {
     Sjsx
 } from "./modules/sjsx"
@@ -28,6 +26,9 @@ import {
 import {
     PanoramaPhoto
 } from "./modules/PanoramaPhoto"
+import {
+    LinkAgeStore
+} from "./modules/LinkAgeStore"
 
 Vue.use(Vuex);
 
@@ -45,6 +46,7 @@ export default new Vuex.Store({
         szy,
         AriCityQuery,
         MousePos,
-        PanoramaPhoto
+        PanoramaPhoto,
+        LinkAgeStore
     }
 });

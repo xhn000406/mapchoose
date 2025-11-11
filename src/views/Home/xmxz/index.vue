@@ -123,6 +123,7 @@
     <div class="showBackBtn  back-arrow" @click="showBackBtn"></div>
 
     <!-- <button class="ShowPanelBtn" >面板</button> -->
+     <div class="controller-tool">
     <div @click="ShowPanel" class="ShowPanelBtn">
       <!-- spin="true" rotate="90" -->
       <!-- <a-icon
@@ -150,10 +151,38 @@
         style="font-size: 30px"
       >
         <use xlink:href="#icon-fullscreen-exit"></use>
-      </svg>
-      <!-- <i class="icon-fullscreen-exit" :style="{ fontSize: '30px', color: '#fff' }" v-if="IsShowXmxz"></i>
-      <i class="icon-fullscreen" :style="{ fontSize: '10px', color: '#fff' }" v-if="!IsShowXmxz"></i> -->
+      </svg> 
+
+  
+             
+       
+
+     <!-- <i class="icon-fullscreen-exit" :style="{ fontSize: '30px', color: '#fff' }" v-if="IsShowXmxz"></i>
+      <i class="icon-fullscreen" :style="{ fontSize: '10px', color: '#fff' }" v-if="!IsShowXmxz"></i>  -->
     </div>
+    <div class="ShowPanelBtn" @click="hanldeFullController" >
+          <img class="icon" style="font-size: 30px" src="../../../assets/images/home/open.png" alt="">
+    </div>
+       <div class="ShowPanelBtn" @click="jumpWebgl">
+      <img src="../../../assets/images/home/webgl.png" alt="" style="font-size: 30px;height: 30px; width: 30px;" />
+    </div>
+    </div>
+     <!-- <div class="quanping" v-show="!flag">
+      <img
+        src="../../../assets/images/home/open.png"
+        class="quanping"
+        @click="openFull"
+        alt=""
+      />
+    </div>
+    <div class="zhongping" v-show="flag">
+      <img
+        src="../../../assets/images/home/close.png"
+        class="zhongping"
+        @click="closeFull"
+        alt=""
+      />
+    </div> -->
     <Bounce v-if="IsShowBoune" />
     <Photo v-if="PhotoShow" />
     <router-view />
@@ -201,7 +230,7 @@ export default {
           name: "画面",
         },
       ],
-
+        flag: false,
       // 是否显示二级工具栏的active
       secondToolsActive: false,
 
@@ -258,10 +287,13 @@ export default {
     //     }
     //     console.log(1111111111);
     // },
+    jumpWebgl(){
+window.location.href =webglUrl
+    },
     ...mapActions({
       setToolsType_act: "Sjsx/setToolsType_act",
     }),
-    ...mapMutations("Sjsx", ["setIsShowXmxz", "setMouseClickPoints_mut"]),
+    ...mapMutations("Sjsx", ["setIsShowXmxz", "setMouseClickPoints_mut","setIsShowXmxzVal"]),
     ShowPanel() {
       this.setIsShowXmxz();
       //   console.log(this.IsShowXmxz,"this.IsShowXmxz的值");
@@ -269,12 +301,27 @@ export default {
       if (this.IsShowXmxz == false && this.tuliData) {
         console.log("图例收到最右侧");
         // console.log(el.style.width,"el.width");
-        el.className = "tuli fadeout";
-        el.style.left = "85%";
+        // el.className = "tuli fadeout";
+        // el.style.left = "85%";
+      
+
       } else if (this.IsShowXmxz == true && this.tuliData) {
         console.log("图例回到原来位置");
-        el.className = "tuli fadein";
-        el.style.left = "63.4%";
+        // el.className = "tuli fadein";
+        // el.style.left = "63.4%";
+          if(!this.flag){
+           parent.postMessage(
+          {
+      type: "openFullscreen",
+      param: null,
+      callback: null,
+        },
+         "*"
+          );    
+        this.flag = true
+         console.log('点击开启')
+        }
+
       }
     },
 
@@ -512,6 +559,30 @@ export default {
         }
       }
     },
+    async hanldeFullController(){
+      if(this.flag){
+        parent.postMessage(
+    {
+      type: "closeFullscreen",
+      param: null,
+      callback: null,
+    },
+    "*"
+  ); 
+  this.flag = false
+  this.setIsShowXmxzVal(false)
+      }else{
+         parent.postMessage(
+    {
+      type: "openFullscreen",
+      param: null,
+      callback: null,
+    },
+    "*"
+  );
+  this.flag = true
+      }
+    },
     async showBackBtn() {
       console.log(window.parent);
       console.log("进入了showBackBtn");
@@ -585,7 +656,7 @@ export default {
   }
 
   .ShowPanelBtn {
-    position: absolute;
+    display: flex;
     left: 20px;
     top: 10%;
     cursor: pointer;
@@ -607,17 +678,7 @@ export default {
   cursor: pointer;
 }
 
-.back-arrow::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 20px;
-  height: 20px;
-  border-top: 2px solid #000;
-  border-right: 2px solid #000;
-  transform: rotate(-135deg);
-}
+
 .tools {
   position: absolute;
   display: none !important;
@@ -743,5 +804,18 @@ export default {
   font-size: 14px;
   cursor: pointer;
   padding-left: 20px;
+}
+.controller-tool{
+  position: absolute;
+  left: 0px;
+  top: 120px;
+  display: flex;
+  flex-direction: column;
+  height: 100px;
+  justify-content: space-around;
+  left: 20px;
+  @media screen and (min-width: 1200px) {
+    left: 4%;
+  }
 }
 </style>
